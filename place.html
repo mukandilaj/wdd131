@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Page</title>
+    <meta name="description" content="Visit Kinshasa, capital of Democratic Republic of the Congo, and discover the majestic congo river."/>
+    <meta name="author" content="Joe Mukandila Mbwebwe"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/place.css"/>
+    <link rel="stylesheet" href="styles/place-large.css"/>
+    <script src="scripts/place.js" defer></script>
+</head>
+<body>
+  <header>
+    <span id="place-title">Democratic Republic Of the Congo</span>
+  </header>
+
+  <main>
+    <div class="hero">
+      <picture>
+        <source media="(min-width:768px)" srcset="images/hero-large.webp">
+        <img src="images/hero-small.webp" alt="Kinshasa Congo River" width="2048" height="1024">
+      </picture>
+    </div>
+    <section class="data">
+      <h2>Data</h2>
+      <p><strong>Area:</strong> 2,344,858 sq km</p>
+      <p><strong>Population:</strong> 116,452,162</p>
+      <p><strong>Capital:</strong> Kinshasa</p>
+      <p><strong>Language:</strong> French, Kikongo, Lingala, Swahili, Tshiluba</p>
+      <p><strong>Currency:</strong> Congolese franc (CDF)</p>
+      <p><strong>Time Zone:</strong> UTC + 1</p>
+      <p><strong>Calling Code:</strong> +243</p>
+      <p><strong>Internet TLD:</strong> .cd</p>
+    </section>
+    <section class="weather">
+      <h2>Weather</h2>
+      <img src="images/weather-icon.svg" width="50" height="50" alt="Weather Icon Partly Cloudy"/>
+      <p><strong>Temperature:</strong> 31 ℃</p>
+      <p><strong>Conditions:</strong> Partly Cloudy</p>
+      <p><strong>Average Rainfall:</strong> 28.8 cm</p>
+      <p><strong>Wind:</strong> 5 km/h</p>
+      <p><strong>Wind Chill: </strong><span id="windchill"></span></p>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      © <span id="currentyear"></span> | Joe Mukandila Mbwebwe | Democratic
+        Republic Of the Congo
+    </p>
+    <p>Last Modified: <span id="lastModified"></span></p>
+  </footer>
+    
+</body>
+</html>

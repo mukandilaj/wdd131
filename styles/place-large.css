@@ -1,0 +1,43 @@
+@media screen and (min-width: 768px) {
+    main {
+        position: relative;
+    }
+
+    .hero {
+        position: relative;
+    }
+
+    .hero img {
+        width: 100%;
+        display: block;
+    }
+
+    .data {
+        position: absolute;
+        top: 60px;
+        left: 30px;
+        width: 250px;
+        background-color: rgba(255, 255, 255, .85);
+        padding: 1rem;
+        text-align: left;
+    }
+
+    .weather {
+        position: absolute;
+        bottom: 50px;
+        right: 30px;
+        width: 250px;
+        background-color: rgba(255, 255, 255, .85);
+        padding: 1rem;
+        text-align: left;
+    }
+
+    .weather img {
+        display: none;
+    }
+
+    .weather h2::after {
+        content: " ⛅";
+        font-size: 1.5rem;
+    }
+}
