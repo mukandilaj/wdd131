@@ -29,3 +29,26 @@ const products = [
     averagerating: 5.0
   }
 ];
+
+const productSelect = document.querySelector("#productName");
+
+if (productSelect) {
+  products.forEach(product => {
+    const option = document.createElement("option");
+    option.value = product.id;
+    option.textContent = product.name;
+    productSelect.appendChild(option);
+});
+}
+
+const reviewCount = document.querySelector("#reviewCount");
+
+if (reviewCount) {
+    let reviews = Number(localStorage.getItem("reviews")) || 0;
+
+    reviews++;
+
+    localStorage.setItem("reviews", reviews);
+
+    reviewCount.textContent = reviews;
+}
