@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rabbit Farm</title>
+    <meta name="description" content="Learn about rabbit breeding, rabbit care, and popular rabbit breeds at Rabbit Farm.">
+    <meta name="author" content="Joe Mukandila Mbwebwe">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/rabbit.css">
+    <link rel="stylesheet" href="styles/rabbit-large.css">
+    <script src="scripts/rabbit.js" defer></script>
+
+</head>
+<body>
+    <header>
+        <span id="site-title">Rabbit Farm</span>
+        <button id="menu" aria-label="Open navigation menu"></button>
+
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="care.html">Rabbit Care</a></li>
+                <li><a href="contact.html">Contact & Breeds</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="images/hero.webp" alt="Rabbit sitting in the green grass" loading="lazy">
+
+            <h2>Welcome to Rabbit Farm</h2>
+            <p>
+                Your guide to rabbit breeding, feeding, housing and general rabbit care.
+            </p>
+        </section>
+
+        <section>
+            <h2>About Rabbit Farm</h2>
+            <p>
+                Rabbit provides useful information for people who are interested in
+                raising healthy rabbits. Wheter you are a beginner or already have experience,
+                you can find practical tips and resources here.
+            </p>
+        </section>
+
+        <section>
+            <h2>Why Raise Rabbits?</h2>
+
+            <div class="benefits">
+                <article>
+                    <h3>Easy to Care For</h3>
+                    <p>
+                        Rabbits require relatively simple housing and daily care.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Friendly Animals</h3>
+                    <p>
+                        Rabbits are calm and can become great companions.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Good for Small Spaces</h3>
+                    <p>
+                        Rabbit farming can be started in limited spaces.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Popular Rabbit Breeds</h2>
+
+            <div class="breed-preview">
+                <article>
+                    <img src="images/new-zealand.webp" alt="New Zealand Rabbit" loading="lazy">
+                    <h3>New Zealand</h3> 
+                </article>
+
+                <article>
+                    <img src="images/californian.webp" alt="Californian Rabbit" loading="lazy">
+                    <h3>Californian</h3>
+                </article>
+
+                <article>
+                    <img src="images/flemish-giant.webp" alt="Flemish Giant Rabbit" loading="lazy">
+                    <h3>Flemish Giant</h3>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>
+            © <span id="currentyear"></span> | Joe Mukandila Mbwebwe | Democratic
+            Republic Of the Congo
+        </p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,12 @@
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: #f5f5dc;
+}
+
+h1, h2, h3 {
+    color: #2e7d32;
+}
+
+.accent {
+    color: #6d4c41;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rabbit Farm</title>
+    <meta name="description" content="Contact Rabbit Farm and discover popular rabbit breeds">
+    <meta name="author" content="Joe Mukandila Mbwebwe">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/rabbit.css">
+    <link rel="stylesheet" href="styles/rabbit-large.css">
+    <script src="scripts/contact.js" defer></script>
+</head>
+<body>
+    <header>
+        <span id="site-title">Rabbit Farm</span>
+        <button id="menu" aria-label="Open navigation menu"></button>
+
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="care.html">Rabbit Care</a></li>
+                <li><a href="contact.html" class="active">Contact & Breeds</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact Rabbit Farm</h1>
+
+        <section>
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+                <label>Name* <input type="text" id="name" name="name" required></label>
+                <label>Email* <input type="email" id="email" name="email" placeholder="someone@gmail.com" required></label>
+                <label for="question">Question*</label>
+                <textarea id="question" rows="5" required></textarea>
+
+                <input type="submit" value="Send Message">
+
+            </form>
+
+            <p id="visitMessage"></p>
+            <p id="formMessage"></p>
+        </section>
+
+        <section>
+            <h2>Popular Rabbit Breeds</h2>
+
+            <div id="rabbitCards"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            © <span id="currentyear"></span> | Joe Mukandila Mbwebwe | Democratic
+            Republic of the Congo
+        </p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+    </footer>
+    
+</body>
+</html>
