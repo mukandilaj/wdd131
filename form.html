@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Product Review Form</title>
-    <meta name="description" content="List of products"/>
+    <meta name="description" content="Product review form allowing users to rate products, select installation dates, and submit feedback for evaluation."/>
     <meta name="author" content="Joe Mukandila Mbwebwe"/>
     <link rel="stylesheet" href="styles/form-normalize.css"/>
     <link rel="stylesheet" href="styles/form-small.css"/>
@@ -19,22 +19,22 @@
     <main>
         <form method="get" action="review.html" class="prodf">
             <label>Product Name
-                <select id="productName"name="product" required>
-                    <option value="" disabled selected>Choose a Product ...</option>
+                <select id="productName" name="product" required>
+                    <option value="" disabled selected>Select a Product ...</option>
                 </select>
             </label>
             <label>Overall Rating
                 <div class="star-rating">
                     
-                    <label>★<input type="radio" name="stars" value="1" required></label>
+                    <label>★<input type="radio" id="star1" name="stars" value="1" required></label>
 
-                    <label>★★<input type="radio" name="stars" value="2" required></label>
+                    <label>★★<input type="radio" id="star2" name="stars" value="2" required></label>
 
-                    <label>★★★<input type="radio" name="stars" value="3" required></label>
+                    <label>★★★<input type="radio" id="star3" name="stars" value="3" required></label>
 
-                    <label>★★★★<input type="radio" name="stars" value="4" required></label>
+                    <label>★★★★<input type="radio" id="star4" name="stars" value="4" required></label>
 
-                    <label>★★★★★<input type="radio" name="stars" value="5" required></label>
+                    <label>★★★★★<input type="radio" id="star5" name="stars" value="5" required></label>
                 </div>
             </label>
             <label>Date of Installation <input type="date" id="installDate" name="installDate" required></label>
