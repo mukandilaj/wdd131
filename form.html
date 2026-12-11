@@ -6,9 +6,7 @@
     <title>Product Review Form</title>
     <meta name="description" content="Product review form allowing users to rate products, select installation dates, and submit feedback for evaluation."/>
     <meta name="author" content="Joe Mukandila Mbwebwe"/>
-    <link rel="stylesheet" href="styles/form-normalize.css"/>
     <link rel="stylesheet" href="styles/form-small.css"/>
-    <link rel="stylesheet" href="styles/form-medium.css"/>
     <link rel="stylesheet" href="styles/form-large.css"/>
     <script src="scripts/form.js" defer></script>
 </head>
@@ -23,7 +21,7 @@
                     <option value="" disabled selected>Select a Product ...</option>
                 </select>
             </label>
-            <label>Overall Rating
+            <label>Overall Rating</label>
                 <div class="star-rating">
                     
                     <label>★<input type="radio" id="star1" name="stars" value="1" required></label>
@@ -36,7 +34,7 @@
 
                     <label>★★★★★<input type="radio" id="star5" name="stars" value="5" required></label>
                 </div>
-            </label>
+            
             <label>Date of Installation <input type="date" id="installDate" name="installDate" required></label>
             <div>Which features did you find in the product?<br>(Check all that apply)</div>
             <label><input type="checkbox" id="durability" name="durability" value="durability"> Durability</label>
